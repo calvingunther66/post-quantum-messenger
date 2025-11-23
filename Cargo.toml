@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "quantum-guard",
+    "aether-core",
+]
+resolver = "2"
